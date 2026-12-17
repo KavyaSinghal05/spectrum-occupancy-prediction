@@ -1,0 +1,6 @@
+Metric,Random Forest,LSTM
+Accuracy,0.9337,0.6051
+Precision,0.9377,0.5941
+Recall,0.9337,0.6051
+F1-Score,0.9341,0.5683
+AUC,0.9700,0.6008

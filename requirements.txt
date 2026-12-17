@@ -1,0 +1,11 @@
+numpy
+scipy
+PyWavelets
+scikit-learn
+tensorflow
+matplotlib
+seaborn
+pandas
+streamlit
+plotly
+joblib
